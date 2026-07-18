@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic Planner — Student Portfolio</title>
+  <meta name="description" content="Interactive task planner for academic work.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="index.html" class="brand">Adereti Jesutosin Micheal<span>.</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">MENU</button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="planner.html">Planner</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Academic Planner</p>
+          <h1>Task catalog</h1>
+          <p class="hero__welcome">
+            Add coursework and deadlines below. Each task is filed as a card —
+            stamp it complete when you're done, or pull it from the catalog.
+          </p>
+        </div>
+
+        <!-- Add-task form -->
+        <form id="task-form" class="task-form card" novalidate>
+          <div class="task-form__row">
+            <div class="field field--grow">
+              <label for="task-title">Task</label>
+              <input type="text" id="task-title" name="task-title" placeholder="e.g. Finish CSS Grid assignment" required>
+            </div>
+            <div class="field">
+              <label for="task-due">Due date</label>
+              <input type="date" id="task-due" name="task-due">
+            </div>
+            <div class="field">
+              <label for="task-priority">Priority</label>
+              <select id="task-priority" name="task-priority">
+                <option value="low">Low</option>
+                <option value="medium" selected>Medium</option>
+                <option value="high">High</option>
+              </select>
+            </div>
+            <button type="submit" class="btn">File task</button>
+          </div>
+          <p id="task-form-error" class="form-error" role="alert" aria-live="polite"></p>
+        </form>
+
+        <!-- Filters -->
+        <div class="task-filters text-mono" role="group" aria-label="Filter tasks">
+          <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="active">Active</button>
+          <button type="button" class="filter-btn" data-filter="completed">Completed</button>
+          <span id="task-count" class="task-count" aria-live="polite"></span>
+        </div>
+
+        <!-- Task catalog -->
+        <ul id="task-list" class="task-list" aria-live="polite"></ul>
+
+        <!-- Empty state -->
+        <p id="empty-state" class="empty-state">
+          No tasks filed yet. Add your first one above.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>&copy; 2026 Adereti Micheal. All Rights Reserved.</span>
+      <span><a href="contact.html">Get in touch →</a></span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/planner.js"></script>
+</body>
+</html>

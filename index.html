@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — Student Portfolio</title>
+  <meta name="description" content="Academic portfolio and student management site.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============================ HEADER / NAV ============================ -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="index.html" class="brand">Adereti Jesutosin Micheal<span>.</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">MENU</button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="planner.html">Planner</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================== HERO / ID CARD =========================== -->
+    <section class="section">
+      <div class="container hero">
+        <div class="hero__card card">
+          <div class="hero__photo">
+            <img src="images/profile.jpeg" alt="Adereti Micheal">
+            <span></span>
+          </div>
+          <div class="hero__details">
+            <h1>Hi, I'm Adereti Micheal.</h1>
+            <p class="hero__welcome">
+              Welcome to my academic portfolio — a running record of what I'm studying,
+              what I'm building, and where to reach me. Have a look around.
+            </p>
+            <div class="hero__meta text-mono">
+              <span><strong>Program</strong> B.Sc. Computer Science</span>
+              <span><strong>Track</strong> Web Development</span>
+              <span><strong>Status</strong> <em class="tag tag--active">Active</em></span>
+            </div>
+            <a href="about.html" class="btn">Read my full bio →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================== BIO =============================== -->
+    <section class="section section--bio">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Brief Biography</p>
+          <h2>A short record of who I am</h2>
+        </div>
+        <div class="card bio__card">
+          <p>
+            Computing is a fascinating field because it simplifies complex real world problems. It enables traditional industries to scale, grow and operate efficiently. My own goal to is to incorporate computing in my own traditional industry, improve processes and create a positive impact for the wider community
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================== MULTIMEDIA INTRO =================== -->
+    <section class="section section--tight">
+      <div class="container">
+        <p class="eyebrow">30-second intro</p>
+        <div class="card media-card">
+          <video controls preload="none" poster="" class="media-card__video">
+            <source src="images/intro.mp4" type="video/mp4">
+            Your browser doesn't support embedded video —
+            <a href="images/intro.mp4">download the clip instead</a>.
+          </video>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <span>&copy; 2026 Adereti Micheal. All Rights Reserved.</span>
+      <span><a href="contact.html">Get in touch →</a></span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

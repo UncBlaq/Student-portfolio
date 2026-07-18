@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Student Portfolio</title>
+  <meta name="description" content="A selection of academic and personal projects.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="index.html" class="brand">Adereti Jesutosin Micheal<span>.</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">MENU</button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="planner.html">Planner</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h1>Selected coursework &amp; builds</h1>
+        </div>
+
+        <div class="grid projects-grid">
+
+          <article class="card project-card">
+            <div class="project-card__shot" aria-hidden="true">
+              <!-- Replace with: <img src="images/project1.png" alt="Screenshot of Project One"> -->
+              <span class="text-mono">SCREENSHOT</span>
+            </div>
+            <p class="eyebrow">Project One</p>
+            <h2>Rewrkit – Microservices-Based Professional Portfolio Platform</h2>
+            <p>
+              Rewrkit is a microservices-based platform that enables professionals and creatives to document their work, track progress, and share their ideas and creative journey. It helps users build an online portfolio, showcase their services, and connect with others in the same industry, making it easier to increase visibility and collaboration.
+
+            </p>
+            <ul class="project-card__stack text-mono">
+              <li>NestJS</li><li>Python</li><li>Next.JS</li><li>AWS</li><li>Microservices Architecture</li>
+            </ul>
+            <div class="project-card__links">
+              <a href="#" class="btn btn--ghost">Live demo →</a>
+              <a href="https://github.com/UncBlaq/rewrkit-ne" class="btn btn--ghost">Source →</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-card__shot" aria-hidden="true">
+              <span class="text-mono">02 · SCREENSHOT</span>
+            </div>
+            <p class="eyebrow">Project Two</p>
+            <h2>Tuition – Student Fee Payment Platform (Flutterwave Challenge)</h2>
+            <p>
+              Tuition is a payment platform developed during the Flutterwave student challenge to simplify tuition fee payments for students and reduce administrative workload for universities. The application streamlines the payment process, making transactions faster, more secure, and easier to manage for both students and educational institutions.
+            </p>
+            <ul class="project-card__stack text-mono">
+              <li>python</li><li>Docker</li>
+            </ul>
+            <div class="project-card__links">
+              <a href="#" class="btn btn--ghost">Live demo →</a>
+              <a href="https://github.com/UncBlaq/tuition2.git" class="btn btn--ghost">Source →</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-card__shot" aria-hidden="true">
+              <span class="text-mono">03 · SCREENSHOT</span>
+            </div>
+            <p class="eyebrow">Project Three</p>
+            <h2>Rivalz RAG Multi-Agent – Intelligent Retrieval & Task Routing System</h2>
+            <p>
+              Rivalz RAG Multi-Agent is a Retrieval-Augmented Generation (RAG) system that uses multiple specialized AI agents to solve complex user queries. The system evaluates each request, selects the most suitable agent, and combines retrieval with large language models to produce more accurate and context-aware responses.
+            </p>
+            <ul class="project-card__stack text-mono">
+              <li>Python</li><li>Multi-Agent Architecture</li><li>Retrieval-Augmented Generation (RAG)</li><li>Large Language Models (LLMs)</li>
+            </ul>
+            <div class="project-card__links">
+              <a href="#" class="btn btn--ghost">Live demo →</a>
+              <a href="https://github.com/UncBlaq/rivalz-rag-multiagent.git" class="btn btn--ghost">Source →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>&copy; 2026 Adereti Micheal. All Rights Reserved.</span>
+      <span><a href="contact.html">Get in touch →</a></span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
